@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PizzaHub - Delicious Pizza Delivered</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <h1 class="logo">Pizza<span>Hub</span></h1>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+        <button class="cart-button" id="cart-button">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </button>
+
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="hero-tag">FRESHLY BAKED, JUST FOR YOU</p>
+        <h2>Good Pizza.<br>Good Mood.</h2>
+        <p>Enjoy delicious pizzas made with fresh ingredients and delivered with love.</p>
+        <a href="#menu" class="order-button">Explore Menu</a>
+    </div>
+</section>
+
+<section class="menu-section" id="menu">
+    <div class="section-heading">
+        <p class="small-heading">WHAT'S COOKING?</p>
+        <h2>Our Delicious Menu</h2>
+        <p>Choose your favourite pizza and enjoy every bite.</p>
+    </div>
+
+    <div class="menu-controls">
+        <input type="text" id="search-input" placeholder="Search your favourite pizza...">
+
+        <div class="category-buttons">
+            <button class="category-btn active" data-category="All">All</button>
+            <button class="category-btn" data-category="Veg">Veg</button>
+            <button class="category-btn" data-category="Non-Veg">Non-Veg</button>
+        </div>
+    </div>
+
+    <div class="pizza-container" id="pizza-container"></div>
+</section>
+
+<section class="about-section" id="about">
+    <div class="about-content">
+        <p class="small-heading">OUR STORY</p>
+        <h2>Made with Love, Served with Happiness</h2>
+        <p>
+            At PizzaHub, we believe that good food brings people together.
+            Our pizzas are prepared with fresh ingredients, delicious toppings
+            and lots of love. From classic vegetarian pizzas to spicy
+            non-vegetarian flavours, we have something for everyone.
+        </p>
+    </div>
+</section>
+
+<section class="cart-section" id="cart-section">
+    <div class="section-heading">
+        <p class="small-heading">YOUR ORDER</p>
+        <h2>Your Shopping Cart</h2>
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-total">
+        <h3>Total: ₹<span id="cart-total">0</span></h3>
+        <button id="checkout-button">Proceed to Checkout</button>
+    </div>
+</section>
+
+<section class="checkout-section" id="checkout-section">
+    <div class="checkout-box">
+        <h2>Complete Your Order</h2>
+
+        <form id="checkout-form">
+            <label for="customer-name">Full Name</label>
+            <input type="text" id="customer-name" placeholder="Enter your name" required>
+
+            <label for="customer-phone">Phone Number</label>
+            <input type="tel" id="customer-phone" placeholder="10-digit phone number"
+                pattern="[0-9]{10}" required>
+
+            <label for="customer-address">Delivery Address</label>
+            <textarea id="customer-address" placeholder="Enter your complete address" required></textarea>
+
+            <button type="submit">Place Order</button>
+        </form>
+    </div>
+</section>
+
+<section class="confirmation-section" id="confirmation-section">
+    <div class="confirmation-box">
+        <div class="success-icon">✓</div>
+        <h2>Order Placed Successfully!</h2>
+        <p>Thank you for ordering from PizzaHub.</p>
+        <p>Your Order ID: <strong id="order-id"></strong></p>
+        <button id="continue-button">Continue Shopping</button>
+    </div>
+</section>
+
+<footer>
+    <h2>Pizza<span>Hub</span></h2>
+    <p>Freshness and happiness in every slice.</p>
+    <p class="copyright">© 2026 PizzaHub. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
